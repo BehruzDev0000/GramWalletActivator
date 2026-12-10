@@ -1,0 +1,27 @@
+# Secrets and local environment config
+.env
+.env.*
+!.env.example
+
+# Telegram userbot session & SQLite database
+*.session
+*.session-journal
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+telethon>=1.45.0
+python-telegram-bot>=22.0
+tonutils>=2.5.1
+pytoniq-core>=0.2.1
+httpx>=0.28.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+pytest-asyncio>=1.0.0
